@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Digitação Divertida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header id="header-info" class="hidden">
+            <span>Aluno(a): <b id="display-name"></b></span>
+            <button onclick="goToMenu()">Voltar ao Menu</button>
+        </header>
+
+        <div id="login-screen" class="screen active">
+            <h1>Digitação Mágica ✨</h1>
+            <p>Digite o seu nome para começar a aventura:</p>
+            <input type="text" id="username-input" placeholder="O seu nome aqui...">
+            <button onclick="login()">Entrar</button>
+        </div>
+
+        <div id="level-screen" class="screen hidden">
+            <h2>Escolha um Nível</h2>
+            <div id="levels-grid" class="levels-grid">
+                </div>
+        </div>
+
+        <div id="game-screen" class="screen hidden">
+            <div class="stats-bar">
+                <span>Nível: <span id="current-level-display">1</span></span>
+                <span>Tempo: <span id="timer">00:00</span></span>
+                <span>Meta: <span id="time-goal">0</span>s</span>
+            </div>
+
+            <div id="text-display" class="text-display">
+                </div>
+
+            <div id="hint-box" class="hint-box hidden">
+                <h3>💡 Dica de Posição!</h3>
+                <p id="hint-text">Use o dedo indicador...</p>
+            </div>
+
+            <div id="message-area" class="message-area"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
